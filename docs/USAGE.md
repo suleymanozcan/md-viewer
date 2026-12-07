@@ -2,7 +2,7 @@
 
 English | [Türkçe](USAGE.tr.md) · [Back to the README](../README.md)
 
-A step-by-step guide, from the first launch to a full AI-agent review loop. The screenshots use made-up sample documents.
+A step-by-step guide, from the first launch to a full AI-agent review loop. The screenshots use made-up sample documents. The steps and screenshots describe the Mac version; [section 12](#12-differences-on-windows) lists what is different on Windows.
 
 - [1. First launch](#1-first-launch)
 - [2. Make MD Viewer your default Markdown app](#2-make-md-viewer-your-default-markdown-app)
@@ -15,6 +15,7 @@ A step-by-step guide, from the first launch to a full AI-agent review loop. The 
 - [9. Settings](#9-settings)
 - [10. Folder access](#10-folder-access)
 - [11. About and Help](#11-about-and-help)
+- [12. Differences on Windows](#12-differences-on-windows)
 
 ## 1. First launch
 
@@ -218,5 +219,84 @@ The direct download and the Mac App Store version are the same app with the same
 </p>
 
 The **Help** menu has **MD Viewer Website**, **Report an Issue…** and **Privacy Policy**.
+
+## 12. Differences on Windows
+
+MD Viewer for Windows is the same viewer with the same features, so the steps above apply. This section lists what is different. For installation, the system requirements and the SmartScreen warning, see [Install on Windows](../README.md#install-on-windows).
+
+### Keyboard shortcuts on Windows
+
+Ctrl takes the place of ⌘ and Alt the place of ⌥. The Mac shortcuts that use ⌃ become Ctrl+Shift or Ctrl, as the table shows. `Ctrl+Alt+<key>` is never used, because AltGr counts as Ctrl+Alt on many keyboards, and `Ctrl+Shift+0` and `Ctrl+Shift+4` are not used either. Every shortcut is also shown in the menus.
+
+| Mac | Windows | Action |
+|---|---|---|
+| ⌘O · ⇧⌘O | Ctrl+O · Ctrl+Shift+O | Open… · Open Folder… |
+| ⌘K | Ctrl+K | Quick Switcher… |
+| ⇧⌘F | Ctrl+Shift+F | Search in Vault… |
+| ⌘F · ⌘G · ⇧⌘G | Ctrl+F · F3 or Ctrl+G · Shift+F3 or Ctrl+Shift+G | Find… · Find Next · Find Previous |
+| ⇧⌘R | Ctrl+Shift+R | Refresh Folder |
+| ⌥⌘O · ⌥⇧⌘O | Alt+O · Alt+Shift+O | Open Side by Side… · Open This Document Side by Side |
+| ⌘W · ⇧⌘W | Ctrl+W or Ctrl+F4 · Ctrl+Shift+W | Close Tab · Close Window |
+| ⌘1 … ⌘8 · ⌘9 | Ctrl+1 … Ctrl+8 · Ctrl+9 | Go to tab 1…8 · Go to the last tab |
+| ⇧⌘[ · ⇧⌘] | Ctrl+PageUp · Ctrl+PageDown (also Ctrl+Shift+Tab · Ctrl+Tab) | Previous tab · Next tab |
+| ⌃⌘1 · ⌃⌘2 | Ctrl+Shift+1 · Ctrl+Shift+2 | Pages view · Flow view |
+| ⌥⌘1 … ⌥⌘6 | Alt+1 … Alt+6 | Sidebar: Thumbnails · Contents · Files · Changes · Comments · Links |
+| ⌃⌘S · ⌃⌥⌘S | Ctrl+B · Ctrl+Shift+B | Hide or show the left sidebar · the right sidebar |
+| ⇧⌘L | Ctrl+Shift+L | Follow Changes |
+| ⌃⌘X · ⌃⌘Y | Ctrl+Shift+X · Ctrl+Shift+Y | Swap Panes · Sync Scrolling |
+| ⌥⌘← · ⌥⌘→ | Alt+← · Alt+→ | Focus the left pane · the right pane |
+| ⌘+ · ⌘− · ⌘0 | Ctrl++ · Ctrl+− · Ctrl+0 | Zoom In · Zoom Out · Reset to Default Zoom |
+| ⌃⌘0 · ⌥⌘0 · ⌥⌘9 | Alt+Shift+0 · Alt+0 · Alt+9 | Actual Size · Fit Width · Fit Page |
+| ⇧⌘K | Ctrl+Shift+K | Add Comment… |
+| ⌘↩ | Ctrl+Enter | Save a comment |
+| ⌥⌘P | Alt+P | Send to Agent (Copy Prompt for Agent) |
+| ⌘Z | Ctrl+Z (redo: Ctrl+Y or Ctrl+Shift+Z) | Undo a task checkbox click |
+| ⇧⌘E · ⌘P | Ctrl+Shift+E · Ctrl+P | Export as PDF… · Print… |
+| ⌘R · ⌃⌘F | Ctrl+R or F5 · F11 | Reload · Enter Full Screen |
+| ⌘, | Ctrl+, | Settings |
+
+Also: **Ctrl+Q** quits and **Ctrl+M** minimizes. **Alt+P** is Send to Agent inside MD Viewer; File Explorer's own shortcut for its preview pane is also Alt+P, and the two do not interfere because each works only in its own window. On a Turkish keyboard, zoom works with Ctrl and the `*` key or Ctrl and `+` on the numeric keypad; see the [FAQ](../README.md#faq).
+
+### Menus and windows
+
+- The menus (**File**, **Edit**, **View**, **Window**, **Help**) are in the title bar, next to the tabs. In a narrow window they fold into one **☰** button. Press **Alt** on its own to move the focus to the menus, or **Alt** with a letter to open one.
+- **Settings…** and **Quit MD Viewer** are in the **File** menu. **About MD Viewer** and **Make Default Markdown Viewer…** are in the **Help** menu.
+- When you close the last window, MD Viewer quits. Starting it without a file shows the welcome window. The files and folders that were open come back at the next start.
+
+### Make MD Viewer the default app on Windows
+
+Windows does not let an app make itself the default, so MD Viewer never does it for you. If no other program handles `.md` files, the installer makes MD Viewer the default for them; if another app already does, nothing is changed. To choose yourself:
+
+- **Windows 11:** *Settings ▸ Apps ▸ Default apps ▸ MD Viewer*, then choose MD Viewer for `.md`. The **Make Default…** button on the welcome window and in Settings, and **Help ▸ Make Default Markdown Viewer…**, open exactly this page.
+- **Windows 10:** *Settings ▸ Apps ▸ Default apps ▸ Choose default apps by file type*, then pick MD Viewer for `.md`. On Windows 10 the **Make Default…** button opens the general *Default apps* page and MD Viewer shows these steps.
+- **Either version:** in File Explorer right-click a `.md` file ▸ *Open with* ▸ *Choose another app* ▸ *MD Viewer* ▸ *Always*.
+
+MD Viewer is also listed under *Open with* for `.canvas` and `.txt` files, but it never offers itself as the default for them. The portable build has no file associations and no **Make Default…** controls.
+
+### Preview in File Explorer
+
+This is the counterpart of Quick Look. With the preview pane on (**Alt+P** in File Explorer), select a Markdown file to read it rendered, with Mermaid diagrams, math and Obsidian syntax. Notes:
+
+- It needs the *Microsoft Edge WebView2 Runtime*, which is included in Windows 11 and on most Windows 10 PCs. Without it the preview shows plain text.
+- If nothing appears, turn on *Show preview handlers in preview pane* in *File Explorer Options ▸ View*.
+- Only one program can preview `.md` files. If another one already does (for example the Markdown preview of PowerToys), MD Viewer does not replace it; *Settings ▸ Default app ▸ File Explorer preview* shows which one is active. Turn the other one off first, then switch MD Viewer's preview on. If you turn PowerToys' preview on later, it takes over from MD Viewer's (that is PowerToys' documented behavior) and MD Viewer's Settings show the conflict again.
+- The preview shows images that are inside the document only; pictures next to the file and web images are not loaded, and `[[links]]` are not resolved.
+- Markdown files larger than 2 MiB are shown as plain text (the first 256 KiB), with a note.
+- Smart App Control can block the unsigned preview component (see [Install on Windows](../README.md#windows-protected-your-pc-smartscreen)); then the preview pane stays empty while the app itself is unaffected.
+
+You can turn the preview off at any time in MD Viewer's Settings. The portable build has no File Explorer preview.
+
+### Taskbar Jump List and recent files
+
+Right-click MD Viewer's button on the taskbar to see the Jump List: your recent documents and a **Recent Folders** list (clicking a folder opens it). Windows adds every file you open to its own *Recent* lists and the Jump List. These lists belong to Windows and are not cleared when you uninstall MD Viewer. The portable build has no Jump List.
+
+### Folders, comments, printing and data
+
+- **No folder access band.** On Windows MD Viewer is not confined by the operating system, so [10. Folder access](#10-folder-access) does not apply. MD Viewer reads the files and folders you open and the files a document links to, such as the pictures next to it, and it does not ask for folder permission. That limit is kept by the app, not enforced by Windows.
+- **Comments.** The comment file `<document>.md.review.md` is written next to the document right away and has the same format as on the Mac. If that folder is not writable, the comments are kept in `%APPDATA%\MD Viewer\Reviews\` and moved next to the document later.
+- **Printing.** **Print** opens the Windows print dialog. Windows does not tell MD Viewer which paper you choose there, so the paper size comes from Settings ▸ *Printing and PDF*. **Export as PDF** is **Ctrl+Shift+E**.
+- **About.** *Help ▸ About MD Viewer* shows the version and build; click the version line to copy it, together with your Windows version and processor architecture, for a support request.
+- **Data.** Settings and the window layout are in `%APPDATA%\MD Viewer`, and the web engine's cache is in `%LOCALAPPDATA%\MD Viewer`. Uninstalling keeps them unless you let the uninstaller delete them. See [PRIVACY.md](../PRIVACY.md).
+- **Updates.** MD Viewer does not check for updates. Download the new installer from the [Releases page](https://github.com/suleymanozcan/md-viewer/releases) and run it over the old version; your settings stay.
 
 Need help? See [SUPPORT.md](../SUPPORT.md).

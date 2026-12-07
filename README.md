@@ -5,7 +5,7 @@
 <h1 align="center">MD Viewer</h1>
 
 <p align="center">
-  <b>A free, native Markdown viewer for macOS, made for the plans AI agents write and for Obsidian vaults.</b>
+  <b>A free Markdown viewer for macOS and Windows, made for the plans AI agents write and for Obsidian vaults.</b>
 </p>
 
 <p align="center">
@@ -17,14 +17,23 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/suleymanozcan/md-viewer/releases/latest/download/MD-Viewer-x64-setup.exe"><b>⬇&nbsp; Download MD Viewer for Windows (x64)</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/suleymanozcan/md-viewer/releases/latest/download/MD-Viewer-arm64-setup.exe"><b>Windows (ARM64)</b></a>
+</p>
+
+<p align="center">
   <img alt="macOS 14 or later" src="https://img.shields.io/badge/macOS-14%2B-1f2328?logo=apple&logoColor=white">
   <img alt="Apple silicon and Intel" src="https://img.shields.io/badge/Apple%20silicon%20%26%20Intel-universal-1f2328">
   <img alt="Signed and notarized by Apple" src="https://img.shields.io/badge/signed%20%26%20notarized-Apple-1f2328">
+  <img alt="Windows 10 and 11, x64 and ARM64" src="https://img.shields.io/badge/Windows-10%20and%2011%2C%20x64%20and%20ARM64-1f2328">
   <img alt="Free" src="https://img.shields.io/badge/price-free-2da44e">
 </p>
 
 <p align="center">
-  Requires macOS 14 or later · Apple silicon and Intel · App Sandbox, Developer ID signed and notarized by Apple · Free, no account, works offline
+  <b>macOS:</b> macOS 14 or later · Apple silicon and Intel · App Sandbox, Developer ID signed and notarized by Apple<br>
+  <b>Windows:</b> Windows 10 or 11 · x64 and ARM64 · installer or portable build · <a href="#windows-protected-your-pc-smartscreen">not code-signed yet</a><br>
+  Free, no account, works offline
 </p>
 
 <p align="center">
@@ -35,6 +44,7 @@
   <a href="#why-md-viewer">Why</a> ·
   <a href="#features">Features</a> ·
   <a href="#install">Install</a> ·
+  <a href="#install-on-windows">Windows</a> ·
   <a href="#folder-access">Folder access</a> ·
   <a href="#keyboard-shortcuts">Shortcuts</a> ·
   <a href="#faq">FAQ</a> ·
@@ -46,10 +56,12 @@
 
 - **Read what agents write, while they write it.** Plans, specs and architecture notes from AI coding agents are Markdown. MD Viewer follows the file as the agent edits it, shows what changed, lets you comment on any passage, and hands those comments back to the agent as a ready-made prompt.
 - **Made for Obsidian vaults.** Open any note or folder and get wikilinks, embeds, callouts, properties, backlinks, tags, quick switching, vault search and canvases, without starting Obsidian.
-- **Light and local.** A native SwiftUI app, a download of about 13 MB, no Electron, no account. Mermaid, KaTeX and everything else are bundled, so it works fully offline.
-- **Free, sandboxed and private.** No ads, no telemetry, no subscription. Your documents stay on your Mac, and MD Viewer runs in the macOS App Sandbox: it can only read what you open or allow (see [Folder access](#folder-access)). See [PRIVACY.md](PRIVACY.md).
+- **Local and offline.** On the Mac a native SwiftUI app, a download of about 13 MB, no Electron. On Windows the same viewer is built on Electron and carries its own copy of Chromium, so the download is larger (about 110 MB). No account. Mermaid, KaTeX and everything else are bundled, so it works fully offline.
+- **Free and private.** No ads, no telemetry, no subscription. Your documents stay on your computer. On the Mac, MD Viewer runs in the macOS App Sandbox: it can only read what you open or allow (see [Folder access](#folder-access)). Windows has no such sandbox: there MD Viewer reads only what you open and the files a document links to, and the app, not Windows, enforces that limit. See [PRIVACY.md](PRIVACY.md).
 
 ## Features
+
+Shortcuts in this section are the Mac ones; on Windows they use Ctrl and Alt (see the [Windows shortcut table](docs/USAGE.md#keyboard-shortcuts-on-windows)). The screenshots show the Mac version unless they say Windows.
 
 ### Reading
 
@@ -203,6 +215,8 @@ A small card under the toolbar sums up the document at a glance, counted from th
 
 Select text, or click the **+** beside a block, and press **⇧⌘K** to leave a comment. Comments never touch your document: they are saved in a side file named `<document>.md.review.md` next to it. If MD Viewer has no access to the document's folder yet, it keeps the comments inside the app and offers **Grant Access…** in a band at the bottom of the window; once you allow the folder, the comments move next to the document (see [Folder access](#folder-access)). **Send to Agent** (**⌥⌘P**, or *Edit ▸ Copy Prompt for Agent*) puts all open comments on the clipboard as a formatted prompt with the document path and the quoted passages, ready to paste into your agent.
 
+On Windows the comment side file is written next to the document right away, in the same format as on the Mac. If that folder is not writable, the comments are kept in the app's data folder and moved next to the document later.
+
 <table>
   <tr>
     <td width="50%" align="center"><img src="docs/screenshots/comment-en.png" alt="Writing a comment on a selected paragraph in the Comments sidebar"><br><sub>Writing a comment (⌘↩ saves).</sub></td>
@@ -230,6 +244,8 @@ Click a `- [ ]` checkbox and MD Viewer writes the change to the `.md` file. **�
 
 **Export as PDF** (**⇧⌘E**) saves the document with the selected theme. **Print** (**⌘P**) pages the document for the paper selected in the print panel (A4, or Letter in the US) with a 20 mm margin, and uses the light theme by default: white paper and black text are easier to read and save ink, even if you read in the dark theme. Settings ▸ *Printing and PDF* ▸ *Theme when printing* switches to the selected theme.
 
+On Windows, **Print** (**Ctrl+P**) opens the Windows print dialog, and the paper size comes from Settings ▸ *Printing and PDF*, because Windows does not tell MD Viewer which paper you choose in its dialog. **Export as PDF** is **Ctrl+Shift+E**.
+
 <p align="center">
   <img src="docs/screenshots/print-en.png" width="860" alt="The print panel in front of a dark-theme document, with a light page in the preview">
   <br><sub>Print preview: a dark-theme document prints on a light page.</sub>
@@ -239,9 +255,11 @@ Click a `- [ ]` checkbox and MD Viewer writes the change to the `.md` file. **�
 
 Press **Space** on a Markdown file in Finder to preview it with the same renderer: Mermaid, KaTeX, code highlighting, the light and dark themes and Obsidian syntax. Quick Look has no vault, so `[[links]]` are not resolved there, images next to the file are not shown, and files over 2 MiB appear as plain text.
 
+On Windows the counterpart is the preview pane in File Explorer; see [Windows notes](#windows-notes).
+
 #### Settings
 
-Theme, default view and zoom, printing theme, how new documents open (tab or window), follow defaults, Markdown dialect, vault indexing prompt, interface language (System, Türkçe or English; applied after a restart), remote images, the folders you have allowed ([Folder access](#folder-access)) and the default Markdown app.
+Theme, default view and zoom, printing theme, how new documents open (tab or window), follow defaults, Markdown dialect, vault indexing prompt, interface language (System, Türkçe or English; applied after a restart), remote images, the folders you have allowed ([Folder access](#folder-access), macOS only) and the default Markdown app (on Windows also the File Explorer preview).
 
 <p align="center">
   <img src="docs/screenshots/settings-en.png" width="720" alt="The Settings window, top and bottom parts side by side">
@@ -250,7 +268,7 @@ Theme, default view and zoom, printing theme, how new documents open (tab or win
 
 #### About and Help
 
-**MD Viewer ▸ About MD Viewer** shows the version and build. Click the version line to copy it, together with your macOS version and processor architecture, and paste it into a support request. The buttons open the website, a new email to the developer, the source and downloads page, the issue form and the privacy policy in your default apps. **Licenses and Notices** lists the open-source libraries inside MD Viewer with their full license texts; the texts ship in the app and open without a network connection. The **Help** menu has the same website, issue and privacy links.
+**MD Viewer ▸ About MD Viewer** (on Windows **Help ▸ About MD Viewer**) shows the version and build. Click the version line to copy it, together with your macOS or Windows version and processor architecture, and paste it into a support request. The buttons open the website, a new email to the developer, the source and downloads page, the issue form and the privacy policy in your default apps. **Licenses and Notices** lists the open-source libraries inside MD Viewer with their full license texts; the texts ship in the app and open without a network connection. The **Help** menu has the same website, issue and privacy links.
 
 <p align="center">
   <img src="docs/screenshots/about-en.png" width="380" alt="The About window with the version, the developer card and six link buttons">
@@ -258,6 +276,8 @@ Theme, default view and zoom, printing theme, how new documents open (tab or win
 </p>
 
 ## Install
+
+**macOS:** follow the steps below. **Windows:** see [Install on Windows](#install-on-windows).
 
 1. [Download the DMG](https://github.com/suleymanozcan/md-viewer/releases/latest/download/MDViewer.dmg) (older versions are on the [Releases page](https://github.com/suleymanozcan/md-viewer/releases)).
 2. Open the DMG and drag **MD Viewer** onto the **Applications** shortcut.
@@ -285,7 +305,60 @@ shasum -a 256 ~/Downloads/MDViewer.dmg
 
 **Appearance.** On macOS 26 the interface uses Liquid Glass. On macOS 14 and 15 it uses the system's translucent materials.
 
+## Install on Windows
+
+MD Viewer for Windows needs **Windows 10 or 11** on an **x64 or ARM64** PC. It is the same viewer as on the Mac, with the same renderer and the same Markdown and Obsidian syntax, built on Electron. The installer is about 110 MB because it carries its own copy of Chromium.
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/screenshots/windows-welcome.png" alt="The MD Viewer welcome window on Windows with a drop zone, the Open File button showing Ctrl+O, and empty lists of recent files and folders"><br><sub>The welcome window on Windows.</sub></td>
+    <td width="50%" align="center"><img src="docs/screenshots/windows-pages.png" alt="MD Viewer on Windows showing a long sample document in Pages mode with the page thumbnails and Contents list on the left"><br><sub>Pages mode on Windows (the sample document is in Turkish).</sub></td>
+  </tr>
+</table>
+
+1. Download the installer for your PC from the [Releases page](https://github.com/suleymanozcan/md-viewer/releases/latest): [**x64**](https://github.com/suleymanozcan/md-viewer/releases/latest/download/MD-Viewer-x64-setup.exe) (most PCs) or [**ARM64**](https://github.com/suleymanozcan/md-viewer/releases/latest/download/MD-Viewer-arm64-setup.exe) (Surface Pro X, PCs with a Snapdragon X processor and other ARM devices). To see which one you have, open *Settings ▸ System ▸ About* and read *System type*.
+2. Run it. MD Viewer installs for your user only and does not ask for administrator rights. You can change the folder on the second page.
+3. Open MD Viewer from the Start menu, or double-click a `.md` file.
+
+A **portable** build is on the [Releases page](https://github.com/suleymanozcan/md-viewer/releases/latest) too (`MD-Viewer-<version>-x64-portable.exe` and `MD-Viewer-<version>-arm64-portable.exe`). It needs no installation, but it has no file associations, no Start menu entry, no taskbar Jump List, no File Explorer preview and no *Make Default…* controls; use the installer for those.
+
+**Check the download (optional).** Every `.exe` on the Releases page has a matching `<file name>.sha256` next to it. The two fixed-name download links above are copies of the versioned installers, so compare against `MD-Viewer-<version>-x64-setup.exe.sha256` or `MD-Viewer-<version>-arm64-setup.exe.sha256`. In PowerShell (letter case in the hash does not matter):
+
+```powershell
+Get-FileHash $env:USERPROFILE\Downloads\MD-Viewer-x64-setup.exe -Algorithm SHA256
+```
+
+**What to know first.**
+
+- The executables are **not code-signed yet**, so Windows will ask you to confirm the first run (see below).
+- The **ARM64** installer and portable build are built and packaged, but have not been run on a real ARM64 PC yet.
+- **Windows 10** is supported, but the automated tests ran on Windows Server 2025 (x64) only.
+- **Appearance.** On Windows 11 the window uses the Mica material; Windows 10 shows a plain background.
+- **Language.** The interface is available in English and Türkçe and follows your system language; change it under *View ▸ Language* or in Settings.
+
+### "Windows protected your PC" (SmartScreen)
+
+The first time you run a downloaded installer, Windows SmartScreen may show *Windows protected your PC* and call the publisher unknown, because the executables are not signed yet. If you downloaded the file from this page:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
+If **Smart App Control** is on (Windows 11, *Settings ▸ Privacy & security ▸ Windows Security ▸ App & browser control*), it can block unsigned programs completely, and there is no *Run anyway* button. In that case MD Viewer cannot be installed until it is signed. Turning Smart App Control off is a system-wide decision that on most Windows 11 versions cannot be undone without reinstalling Windows, so we do not suggest it.
+
+### Windows notes
+
+- **Shortcuts.** Ctrl takes the place of ⌘ and Alt the place of ⌥, with a few exceptions: for example Pages and Flow are **Ctrl+Shift+1** and **Ctrl+Shift+2**. `Ctrl+Alt+<key>` is never used, because AltGr counts as Ctrl+Alt. The full table is in the [usage guide](docs/USAGE.md#keyboard-shortcuts-on-windows).
+- **Menus.** The menus (File, Edit, View, Window, Help) are in the title bar. In a narrow window they fold into one **☰** button, and **Alt** on its own moves the focus to them. *About MD Viewer* and *Make Default Markdown Viewer…* are in the **Help** menu.
+- **Comments.** The comment file `<document>.md.review.md` has the same format as on the Mac, so an agent reads it the same way.
+- **File Explorer preview.** The counterpart of Quick Look: with the preview pane on (**Alt+P** in File Explorer), select a Markdown file to read it rendered. It needs the *Microsoft Edge WebView2 Runtime* (included in Windows 11 and on most Windows 10 PCs); without it the preview shows plain text. Only one program can preview `.md` files: if another one already does, such as the Markdown preview of PowerToys, MD Viewer does not replace it, and turning PowerToys' preview on later takes over from MD Viewer's. MD Viewer's Settings show which one is active. Details are in the [usage guide](docs/USAGE.md#preview-in-file-explorer).
+- **Default Markdown app.** Windows does not let an app make itself the default, and MD Viewer never tries. If no other program handles `.md` files, the installer makes MD Viewer the default; otherwise nothing is changed. To choose yourself, use *Settings ▸ Apps ▸ Default apps ▸ MD Viewer* (Windows 11) or the **Make Default…** button on the welcome window and in Settings, which opens that page. Steps for both Windows versions are in the [usage guide](docs/USAGE.md#make-md-viewer-the-default-app-on-windows).
+- **No folder access band.** On Windows MD Viewer is not confined by the operating system: it reads the files and folders you open and the files a document links to (for example the pictures next to it), and it does not ask for folder permission. This limit is kept by the app, not enforced by Windows. See [PRIVACY.md](PRIVACY.md).
+- **Uninstall.** *Settings ▸ Apps ▸ Installed apps ▸ MD Viewer ▸ Uninstall.* Your settings and comment backups stay by default; the uninstaller asks whether to delete them too (`%APPDATA%\MD Viewer` and `%LOCALAPPDATA%\MD Viewer`). Windows' own *Recent* lists and Jump Lists belong to Windows and are not cleared.
+- **Updates.** MD Viewer does not check for updates. Download the new installer from the [Releases page](https://github.com/suleymanozcan/md-viewer/releases) and run it over the old version; your settings stay. The Windows build carries its own copy of Chromium, so install new versions when they are announced: they carry Chromium security fixes.
+
 ## Folder access
+
+This section describes the Mac version. On Windows there is no folder access band and no *Folder Access* settings; see [Windows notes](#windows-notes).
 
 MD Viewer runs in the macOS **App Sandbox**; the direct download and the Mac App Store version are sandboxed in the same way. For you it comes down to one rule: MD Viewer can only read what you open or allow. It cannot browse your disk, and no document can make it read files outside the folders you allowed.
 
@@ -328,7 +401,7 @@ For safety, MD Viewer will not take access to your whole home folder, a whole di
 
 ## Keyboard shortcuts
 
-Every shortcut is also in the menus.
+Every shortcut is also in the menus. The table below is for the Mac; the Windows shortcuts are in the [usage guide](docs/USAGE.md#keyboard-shortcuts-on-windows) (Ctrl instead of ⌘ and Alt instead of ⌥, with a few exceptions).
 
 | Shortcut | Action |
 |---|---|
@@ -359,10 +432,15 @@ Every shortcut is also in the menus.
 
 MD Viewer collects no data, has no accounts, analytics or tracking, and sends nothing over the network: MD Viewer's own code has no networking, no update check and no telemetry. The sandbox entitlement for outgoing connections is there only because macOS's web engine, which draws your documents, cannot start without it. Remote images are off by default; if you turn them on, the image servers see your IP address like any website would. The folder permissions you grant are stored only on your Mac. The only things the app ever writes into your files are a task checkbox you click and the `.review.md` comment side file. Read the full policy in [PRIVACY.md](PRIVACY.md) (English and Türkçe).
 
+**On Windows**, MD Viewer's own code makes no network requests, has no update check and no telemetry, and the windows that draw your documents block every web request except images from the internet when you turn that setting on. The Windows version is built on Electron and carries its own copy of Chromium. Settings, the window layout, the files and folders that were open and backups of comments that could not be written next to their document are stored on your PC (in `%APPDATA%\MD Viewer` and `%LOCALAPPDATA%\MD Viewer`) and never leave it. Windows has no App Sandbox; see [Windows notes](#windows-notes) and [PRIVACY.md](PRIVACY.md).
+
 ## FAQ
 
 **The zoom shortcuts do not work on my Turkish keyboard.**
 On the Turkish PC layout, `+` is on Shift+4 and `=` on Shift+0, which collide with system shortcuts such as ⌘⇧4. MD Viewer reads the character the key produces: press **⌘ and the `*` key** (the key to the right of 0, without Shift) or **⌘ and `+` on the numeric keypad** to zoom in, and **⌘ and `-`** (or keypad `-`) to zoom out. On a US layout, ⌘+ and ⌘= both work. In Split View zoom applies to the active pane.
+
+**The zoom shortcuts do not work on my Turkish keyboard (Windows).**
+Press **Ctrl and the `*` key** (the key to the right of 0, without Shift) or **Ctrl and `+` on the numeric keypad** to zoom in, and **Ctrl and `-`** (or keypad `-`) to zoom out. On a US layout, Ctrl+`+` and Ctrl+`=` both work.
 
 **How do I turn off Obsidian syntax?**
 Open Settings ▸ *Markdown* ▸ *Markdown dialect* and choose **GitHub**. Open documents re-render at once. There is no automatic detection: by default every document is read with Obsidian syntax. To stop the vault indexing prompt, switch off *Offer to index Obsidian vaults* in the same section.
@@ -376,14 +454,20 @@ White paper with black text reads better and saves ink. Change it in Settings �
 **The Quick Look preview does not show up.**
 See [Install](#install). Open the app once from Applications and check the Quick Look extensions list in System Settings. If it still does not appear, run `qlmanage -r` in Terminal to reset the Quick Look cache.
 
+**Windows says "Windows protected your PC", or the installer does not start.**
+See [Windows protected your PC](#windows-protected-your-pc-smartscreen). The executables are not signed yet, so SmartScreen asks you to confirm, and Smart App Control, if it is on, can block them completely.
+
+**The File Explorer preview is empty (Windows).**
+Turn the preview pane on with **Alt+P** in File Explorer, and make sure *Show preview handlers in preview pane* is on in *File Explorer Options ▸ View*. If another program, such as PowerToys, already previews `.md` files, MD Viewer does not replace it; MD Viewer's Settings tell you which one is active. With Smart App Control on, the unsigned preview component can be blocked while the app itself works. See [Windows notes](#windows-notes).
+
 **Does MD Viewer edit my files?**
-Only in two cases: when you click a task checkbox (the `.md` file is updated; ⌘Z undoes it), and when you add comments (saved in a separate `<name>.md.review.md` file; the document itself is not changed). Everything else is read-only, and because of the sandbox MD Viewer can only write to files and folders you opened or allowed.
+Only in two cases: when you click a task checkbox (the `.md` file is updated; ⌘Z, on Windows Ctrl+Z, undoes it), and when you add comments (saved in a separate `<name>.md.review.md` file; the document itself is not changed). Everything else is read-only. On the Mac, because of the sandbox, MD Viewer can only write to files and folders you opened or allowed; on Windows there is no sandbox and the app itself keeps to these two cases.
 
 **Where are my comments stored?**
 Next to the document, in `<name>.md.review.md`. It is plain Markdown. Keep it with the document or delete it when you are done. Until you allow the document's folder (see [Folder access](#folder-access)), the comments are kept inside the app instead; they move next to the document as soon as you allow it.
 
 **Does MD Viewer check for updates?**
-No. The direct download never checks; download new versions from the [Releases page](https://github.com/suleymanozcan/md-viewer/releases), and the [changelog](CHANGELOG.md) lists what changed. The Mac App Store version is updated by the App Store.
+No. The direct download never checks; download new versions from the [Releases page](https://github.com/suleymanozcan/md-viewer/releases), and the [changelog](CHANGELOG.md) lists what changed. The Mac App Store version is updated by the App Store. The Windows version does not check either: download the new installer and run it over the old one; your settings stay.
 
 **Why does MD Viewer ask for folder permission?**
 MD Viewer runs in the macOS App Sandbox, so it can only read the file you opened. To show images stored next to the document, resolve `[[links]]` or save comments beside it, it needs the folder. The band appears only then, and only a click on **Grant Access…** opens the folder panel. MD Viewer remembers the folder and lists it under Settings ▸ *Folder Access*, where you can remove it. See [Folder access](#folder-access).
@@ -396,7 +480,7 @@ They are the same app with the same identifier, so macOS can treat the second on
 
 ## Feedback
 
-Found a bug or have an idea? [Open an issue](https://github.com/suleymanozcan/md-viewer/issues/new/choose); the form asks for your macOS version, the MD Viewer version and a small Markdown sample. Please do not attach private documents. You can also write to [hello@minata.dev](mailto:hello@minata.dev). More in [SUPPORT.md](SUPPORT.md) and the [usage guide](docs/USAGE.md).
+Found a bug or have an idea? [Open an issue](https://github.com/suleymanozcan/md-viewer/issues/new/choose); the form asks for your macOS or Windows version, the MD Viewer version and a small Markdown sample. Please do not attach private documents. You can also write to [hello@minata.dev](mailto:hello@minata.dev). More in [SUPPORT.md](SUPPORT.md) and the [usage guide](docs/USAGE.md).
 
 ## About
 

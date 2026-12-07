@@ -5,7 +5,7 @@
 <h1 align="center">MD Viewer</h1>
 
 <p align="center">
-  <b>macOS için ücretsiz, yerel bir Markdown görüntüleyici: yapay zekâ ajanlarının yazdığı planlar ve Obsidian kasaları için.</b>
+  <b>macOS ve Windows için ücretsiz bir Markdown görüntüleyici: yapay zekâ ajanlarının yazdığı planlar ve Obsidian kasaları için.</b>
 </p>
 
 <p align="center">
@@ -17,14 +17,23 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/suleymanozcan/md-viewer/releases/latest/download/MD-Viewer-x64-setup.exe"><b>⬇&nbsp; MD Viewer'ı Windows için indir (x64)</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/suleymanozcan/md-viewer/releases/latest/download/MD-Viewer-arm64-setup.exe"><b>Windows (ARM64)</b></a>
+</p>
+
+<p align="center">
   <img alt="macOS 14 ve üzeri" src="https://img.shields.io/badge/macOS-14%2B-1f2328?logo=apple&logoColor=white">
   <img alt="Apple silikon ve Intel" src="https://img.shields.io/badge/Apple%20silikon%20%26%20Intel-evrensel-1f2328">
   <img alt="Apple tarafından imzalı ve notarize" src="https://img.shields.io/badge/imzalı%20%26%20notarize-Apple-1f2328">
+  <img alt="Windows 10 ve 11, x64 ve ARM64" src="https://img.shields.io/badge/Windows-10%20ve%2011%2C%20x64%20ve%20ARM64-1f2328">
   <img alt="Ücretsiz" src="https://img.shields.io/badge/fiyat-%C3%BCcretsiz-2da44e">
 </p>
 
 <p align="center">
-  macOS 14 ve üzeri · Apple silikon ve Intel · App Sandbox, Developer ID ile imzalı, Apple tarafından notarize edilmiş · Ücretsiz, hesapsız, çevrimdışı çalışır
+  <b>macOS:</b> macOS 14 ve üzeri · Apple silikon ve Intel · App Sandbox, Developer ID ile imzalı, Apple tarafından notarize edilmiş<br>
+  <b>Windows:</b> Windows 10 veya 11 · x64 ve ARM64 · kurucu ya da taşınabilir sürüm · <a href="#windows-bilgisayarınızı-korudu-smartscreen">henüz kod imzalı değil</a><br>
+  Ücretsiz, hesapsız, çevrimdışı çalışır
 </p>
 
 <p align="center">
@@ -35,6 +44,7 @@
   <a href="#neden-md-viewer">Neden</a> ·
   <a href="#özellikler">Özellikler</a> ·
   <a href="#kurulum">Kurulum</a> ·
+  <a href="#windowsta-kurulum">Windows</a> ·
   <a href="#klasör-erişimi">Klasör erişimi</a> ·
   <a href="#klavye-kısayolları">Kısayollar</a> ·
   <a href="#sık-sorulan-sorular">SSS</a> ·
@@ -46,10 +56,12 @@
 
 - **Ajanların yazdığını, yazılırken okuyun.** Yapay zekâ kodlama ajanlarının planları, şartnameleri ve mimari notları Markdown'dır. MD Viewer ajan dosyayı düzenlerken onu takip eder, neyin değiştiğini gösterir, herhangi bir pasaja yorum bırakmanızı sağlar ve bu yorumları ajana hazır bir istem olarak geri verir.
 - **Obsidian kasaları için.** Herhangi bir notu ya da klasörü açın; Obsidian'ı başlatmadan wikilink, gömü, callout, özellik kartı, geri bağlantı, etiket, hızlı geçiş, kasada arama ve canvas'ları alın.
-- **Hafif ve yerel.** SwiftUI ile yazılmış yerel bir uygulama; indirme boyutu yaklaşık 13 MB, Electron yok, hesap yok. Mermaid, KaTeX ve gerisi uygulamanın içinde olduğundan tümüyle çevrimdışı çalışır.
-- **Ücretsiz, korumalı alanda ve gizli.** Reklam yok, telemetri yok, abonelik yok. Belgeleriniz Mac'inizde kalır ve MD Viewer macOS App Sandbox (korumalı alan) içinde çalışır: yalnızca açtığınız ya da izin verdiğiniz öğeleri okuyabilir ([Klasör erişimi](#klasör-erişimi) bölümüne bakın). Bkz. [PRIVACY.md](PRIVACY.md).
+- **Yerel ve çevrimdışı.** Mac'te SwiftUI ile yazılmış yerel bir uygulama; indirme boyutu yaklaşık 13 MB, Electron yok. Windows'ta aynı görüntüleyici Electron üzerine kuruludur ve kendi Chromium kopyasını taşır; bu yüzden indirme daha büyüktür (yaklaşık 110 MB). Hesap yok. Mermaid, KaTeX ve gerisi uygulamanın içinde olduğundan tümüyle çevrimdışı çalışır.
+- **Ücretsiz ve gizli.** Reklam yok, telemetri yok, abonelik yok. Belgeleriniz bilgisayarınızda kalır. Mac'te MD Viewer macOS App Sandbox (korumalı alan) içinde çalışır: yalnızca açtığınız ya da izin verdiğiniz öğeleri okuyabilir ([Klasör erişimi](#klasör-erişimi) bölümüne bakın). Windows'ta böyle bir korumalı alan yoktur: orada MD Viewer yalnız açtığınız dosyaları ve bir belgenin bağlandığı dosyaları okur; bu sınırı Windows değil uygulama uygular. Bkz. [PRIVACY.md](PRIVACY.md).
 
 ## Özellikler
+
+Bu bölümdeki kısayollar Mac içindir; Windows'ta Ctrl ve Alt kullanılır ([Windows kısayol tablosu](docs/USAGE.tr.md#windowsta-klavye-kısayolları)). Ekran görüntüleri, "Windows" yazmıyorsa Mac sürümünü gösterir.
 
 ### Okuma
 
@@ -203,6 +215,8 @@ Araç çubuğunun altındaki küçük kart belgeyi bir bakışta özetler; değe
 
 Metni seçin ya da bir bloğun yanındaki **+** işaretine tıklayın ve yorum eklemek için **⇧⌘K**'ya basın. Yorumlar belgenize **dokunmaz**: yanındaki `<belge>.md.review.md` adlı bir yan dosyada saklanır. MD Viewer belgenin klasörüne henüz erişemiyorsa yorumları uygulamanın içinde tutar ve pencerenin altındaki şeritte **Erişim Ver…** önerir; klasöre izin verdiğinizde yorumlar belgenin yanına taşınır ([Klasör erişimi](#klasör-erişimi)). **Ajana Gönder** (**⌥⌘P** ya da *Düzen ▸ Ajan İçin İstemi Kopyala*) açık yorumların hepsini belge yolu ve alıntılarla biçimli bir istem olarak panoya koyar; ajanınıza yapıştırmanız yeter.
 
+Windows'ta yorum yan dosyası doğrudan belgenin yanına, Mac'tekiyle aynı biçimde yazılır. Klasör yazılabilir değilse yorumlar uygulamanın veri klasöründe tutulur ve sonra belgenin yanına taşınır.
+
 <table>
   <tr>
     <td width="50%" align="center"><img src="docs/screenshots/comment-tr.png" alt="Yorumlar kenar çubuğunda seçili bir paragrafa yorum yazılıyor"><br><sub>Yorum yazmak (⌘↩ kaydeder).</sub></td>
@@ -230,6 +244,8 @@ Bir `- [ ]` kutusuna tıklayın; MD Viewer değişikliği `.md` dosyasına yazar
 
 **PDF Olarak Dışa Aktar** (**⇧⌘E**) belgeyi seçili temayla kaydeder. **Yazdır** (**⌘P**) belgeyi yazdırma panelinde seçili kâğıda göre (A4, ABD'de Letter) 20 mm kenar boşluğuyla sayfalar ve varsayılan olarak açık temayı kullanır: beyaz kâğıt ve siyah metin, siz koyu temada okusanız bile daha okunaklıdır ve mürekkep tasarrufu sağlar. Ayarlar ▸ *Yazdırma ve PDF* ▸ *Yazdırırken tema* ile seçili temaya geçilir.
 
+Windows'ta **Yazdır** (**Ctrl+P**) Windows yazdırma penceresini açar; kâğıt boyutu Ayarlar ▸ *Yazdırma ve PDF*'ten gelir, çünkü Windows seçtiğiniz kâğıdı MD Viewer'a bildirmez. **PDF Olarak Dışa Aktar** **Ctrl+Shift+E**'dir.
+
 <p align="center">
   <img src="docs/screenshots/print-tr.png" width="860" alt="Koyu temalı bir belgenin önünde yazdırma paneli; önizlemede açık renkli sayfa">
   <br><sub>Yazdırma önizlemesi: koyu temalı belge açık renkli sayfaya basılır.</sub>
@@ -239,9 +255,11 @@ Bir `- [ ]` kutusuna tıklayın; MD Viewer değişikliği `.md` dosyasına yazar
 
 Finder'da bir Markdown dosyasında **Boşluk** tuşuna basın; aynı oluşturucuyla önizlenir: Mermaid, KaTeX, kod vurgulama, açık ve koyu tema ve Obsidian söz dizimi. Quick Look'ta kasa yoktur; bu yüzden `[[bağlantı]]`lar çözümlenmez, dosyanın yanındaki görseller gösterilmez ve 2 MiB üstü dosyalar düz metin görünür.
 
+Windows'ta karşılığı Dosya Gezgini'ndeki önizleme bölmesidir; bkz. [Windows notları](#windows-notları).
+
 #### Ayarlar
 
-Tema, varsayılan görünüm ve yakınlaştırma, yazdırma teması, yeni belgelerin nasıl açılacağı (sekme ya da pencere), takip varsayılanları, Markdown lehçesi, kasa dizinleme önerisi, arayüz dili (Sistem, Türkçe ya da English; yeniden başlatınca uygulanır), uzak görseller, izin verdiğiniz klasörler ([Klasör erişimi](#klasör-erişimi)) ve varsayılan Markdown uygulaması.
+Tema, varsayılan görünüm ve yakınlaştırma, yazdırma teması, yeni belgelerin nasıl açılacağı (sekme ya da pencere), takip varsayılanları, Markdown lehçesi, kasa dizinleme önerisi, arayüz dili (Sistem, Türkçe ya da English; yeniden başlatınca uygulanır), uzak görseller, izin verdiğiniz klasörler ([Klasör erişimi](#klasör-erişimi), yalnız macOS) ve varsayılan Markdown uygulaması (Windows'ta ayrıca Dosya Gezgini önizlemesi).
 
 <p align="center">
   <img src="docs/screenshots/settings-tr.png" width="720" alt="Ayarlar penceresinin üst ve alt bölümleri yan yana">
@@ -250,7 +268,7 @@ Tema, varsayılan görünüm ve yakınlaştırma, yazdırma teması, yeni belgel
 
 #### Hakkında penceresi ve Yardım menüsü
 
-**MD Viewer ▸ MD Viewer Hakkında** sürümü ve derleme numarasını gösterir. Sürüm satırına tıklayınca macOS sürümünüz ve işlemci mimarinizle birlikte panoya kopyalanır; destek talebinize yapıştırabilirsiniz. Düğmeler web sitesini, geliştiriciye yeni bir e-postayı, kaynak ve indirmeler sayfasını, sorun formunu ve gizlilik politikasını varsayılan uygulamalarınızda açar. **Lisanslar ve Bildirimler**, MD Viewer'ın içindeki açık kaynak kütüphaneleri tam lisans metinleriyle listeler; metinler uygulamayla gelir ve ağ bağlantısı olmadan açılır. **Yardım** menüsünde aynı web sitesi, sorun ve gizlilik bağlantıları bulunur.
+**MD Viewer ▸ MD Viewer Hakkında** (Windows'ta **Yardım ▸ MD Viewer Hakkında**) sürümü ve derleme numarasını gösterir. Sürüm satırına tıklayınca macOS ya da Windows sürümünüz ve işlemci mimarinizle birlikte panoya kopyalanır; destek talebinize yapıştırabilirsiniz. Düğmeler web sitesini, geliştiriciye yeni bir e-postayı, kaynak ve indirmeler sayfasını, sorun formunu ve gizlilik politikasını varsayılan uygulamalarınızda açar. **Lisanslar ve Bildirimler**, MD Viewer'ın içindeki açık kaynak kütüphaneleri tam lisans metinleriyle listeler; metinler uygulamayla gelir ve ağ bağlantısı olmadan açılır. **Yardım** menüsünde aynı web sitesi, sorun ve gizlilik bağlantıları bulunur.
 
 <p align="center">
   <img src="docs/screenshots/about-tr.png" width="380" alt="Sürüm, geliştirici kartı ve altı bağlantı düğmesiyle Hakkında penceresi">
@@ -258,6 +276,8 @@ Tema, varsayılan görünüm ve yakınlaştırma, yazdırma teması, yeni belgel
 </p>
 
 ## Kurulum
+
+**macOS:** aşağıdaki adımları izleyin. **Windows:** bkz. [Windows'ta kurulum](#windowsta-kurulum).
 
 1. [DMG'yi indirin](https://github.com/suleymanozcan/md-viewer/releases/latest/download/MDViewer.dmg) (eski sürümler [Sürümler sayfasında](https://github.com/suleymanozcan/md-viewer/releases)).
 2. DMG'yi açın ve **MD Viewer**'ı **Applications** kısayoluna sürükleyin.
@@ -285,7 +305,60 @@ shasum -a 256 ~/Downloads/MDViewer.dmg
 
 **Görünüm.** macOS 26'da arayüz Liquid Glass kullanır. macOS 14 ve 15'te sistemin yarı saydam malzemelerini kullanır.
 
+## Windows'ta kurulum
+
+MD Viewer'ın Windows sürümü **Windows 10 ya da 11** yüklü, **x64 veya ARM64** bir PC ister. Mac'tekiyle aynı görüntüleyicidir (aynı çizim, aynı Markdown ve Obsidian söz dizimi) ve Electron üzerine kuruludur. Kurucu, kendi Chromium kopyasını taşıdığı için yaklaşık 110 MB'tır.
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/screenshots/windows-welcome.png" alt="Windows'ta MD Viewer karşılama penceresi: bırakma alanı, Ctrl+O gösteren Dosya Aç düğmesi ve boş son dosya ile klasör listeleri"><br><sub>Windows'ta karşılama penceresi (arayüz İngilizce).</sub></td>
+    <td width="50%" align="center"><img src="docs/screenshots/windows-pages.png" alt="Windows'ta MD Viewer, uzun bir örnek belgeyi Sayfa modunda, solda sayfa küçük resimleri ve İçindekiler listesiyle gösteriyor"><br><sub>Windows'ta Sayfa modu (arayüz İngilizce).</sub></td>
+  </tr>
+</table>
+
+1. PC'nize uygun kurucuyu [Sürümler sayfasından](https://github.com/suleymanozcan/md-viewer/releases/latest) indirin: [**x64**](https://github.com/suleymanozcan/md-viewer/releases/latest/download/MD-Viewer-x64-setup.exe) (çoğu PC) ya da [**ARM64**](https://github.com/suleymanozcan/md-viewer/releases/latest/download/MD-Viewer-arm64-setup.exe) (Surface Pro X, Snapdragon X işlemcili PC'ler ve diğer ARM cihazlar). Hangisine sahip olduğunuzu görmek için *Ayarlar ▸ Sistem ▸ Hakkında* sayfasında *Sistem türü*'ne bakın.
+2. Çalıştırın. MD Viewer yalnız sizin kullanıcınız için kurulur ve yönetici izni istemez. Klasörü ikinci sayfada değiştirebilirsiniz.
+3. MD Viewer'ı Başlat menüsünden açın ya da bir `.md` dosyasına çift tıklayın.
+
+[Sürümler sayfasında](https://github.com/suleymanozcan/md-viewer/releases/latest) **taşınabilir** sürüm de vardır (`MD-Viewer-<sürüm>-x64-portable.exe` ve `MD-Viewer-<sürüm>-arm64-portable.exe`). Kurulum gerektirmez, ama dosya ilişkilendirmesi, Başlat menüsü girdisi, görev çubuğu atlama listesi, Dosya Gezgini önizlemesi ve *Varsayılan Yap…* denetimleri yoktur; bunlar için kurucuyu kullanın.
+
+**İndirmeyi doğrulayın (isteğe bağlı).** Sürümler sayfasındaki her `.exe` dosyasının yanında ona ait bir `<dosya adı>.sha256` dosyası vardır. Yukarıdaki iki sabit adlı indirme bağlantısı sürüm adlı kurucuların kopyasıdır; bu yüzden `MD-Viewer-<sürüm>-x64-setup.exe.sha256` ya da `MD-Viewer-<sürüm>-arm64-setup.exe.sha256` ile karşılaştırın. PowerShell'de (özetteki harf büyüklüğü önemli değildir):
+
+```powershell
+Get-FileHash $env:USERPROFILE\Downloads\MD-Viewer-x64-setup.exe -Algorithm SHA256
+```
+
+**Önce bilmeniz gerekenler.**
+
+- Çalıştırılabilir dosyalar **henüz kod imzalı değildir**; bu yüzden Windows ilk çalıştırmada onay isteyecektir (aşağıya bakın).
+- **ARM64** kurucusu ve taşınabilir sürümü derlenip paketlenir, ama gerçek bir ARM64 PC'de henüz çalıştırılmamıştır.
+- **Windows 10** desteklenir, ama otomatik testler yalnız Windows Server 2025'te (x64) çalıştı.
+- **Görünüm.** Windows 11'de pencere Mica malzemesini kullanır; Windows 10 düz bir zemin gösterir.
+- **Dil.** Arayüz Türkçe ve English olarak sunulur ve sistem dilinizi izler; *Görünüm ▸ Dil* menüsünden ya da Ayarlar'dan değiştirin.
+
+### "Windows bilgisayarınızı korudu" (SmartScreen)
+
+İndirdiğiniz kurucuyu ilk çalıştırışınızda Windows SmartScreen, çalıştırılabilir dosyalar henüz imzalı olmadığı için *Windows bilgisayarınızı korudu* uyarısını gösterebilir ve yayıncıyı bilinmeyen olarak adlandırabilir. Dosyayı bu sayfadan indirdiyseniz:
+
+1. **Ek bilgi**'ye tıklayın.
+2. **Yine de çalıştır**'a tıklayın.
+
+**Akıllı Uygulama Denetimi** (Smart App Control) açıksa (Windows 11, *Ayarlar ▸ Gizlilik ve güvenlik ▸ Windows Güvenliği ▸ Uygulama ve tarayıcı denetimi*), imzasız programları tümüyle engelleyebilir ve "Yine de çalıştır" düğmesi çıkmaz. Bu durumda MD Viewer imzalanana kadar kurulamaz. Akıllı Uygulama Denetimi'ni kapatmak tüm sistemi ilgilendiren bir karardır ve çoğu Windows 11 sürümünde Windows'u yeniden kurmadan geri alınamaz; bu yüzden önermiyoruz.
+
+### Windows notları
+
+- **Kısayollar.** ⌘ yerine Ctrl, ⌥ yerine Alt kullanılır; birkaç istisna vardır: örneğin Sayfa ve Akış **Ctrl+Shift+1** ve **Ctrl+Shift+2**'dir. AltGr, Ctrl+Alt sayıldığı için `Ctrl+Alt+<tuş>` hiç kullanılmaz. Tablonun tamamı [kullanım kılavuzundadır](docs/USAGE.tr.md#windowsta-klavye-kısayolları).
+- **Menüler.** Menüler (Dosya, Düzen, Görünüm, Pencere, Yardım) başlık çubuğundadır. Dar pencerede tek **☰** düğmesine iner; **Alt** tuşuna tek başına basmak odağı menülere taşır. *MD Viewer Hakkında* ve *Varsayılan Markdown Görüntüleyici Yap…* **Yardım** menüsündedir.
+- **Yorumlar.** `<belge>.md.review.md` yorum dosyası Mac'tekiyle aynı biçimdedir; bir ajan onu aynı şekilde okur.
+- **Dosya Gezgini önizlemesi.** Quick Look'un karşılığı: önizleme bölmesi açıkken (Dosya Gezgini'nde **Alt+P**) bir Markdown dosyası seçin ve çizilmiş olarak okuyun. *Microsoft Edge WebView2 Çalışma Zamanı* gerekir (Windows 11'de ve çoğu Windows 10 PC'de vardır); yoksa önizleme düz metin gösterir. `.md` dosyalarını yalnız tek program önizleyebilir: başka biri zaten yapıyorsa (örneğin PowerToys'un Markdown önizlemesi) MD Viewer onun yerini almaz; PowerToys'un önizlemesini sonradan açarsanız MD Viewer'ınkinin yerini alır. MD Viewer Ayarları hangisinin etkin olduğunu gösterir. Ayrıntılar [kullanım kılavuzundadır](docs/USAGE.tr.md#dosya-gezgininde-önizleme).
+- **Varsayılan Markdown uygulaması.** Windows bir uygulamanın kendini varsayılan yapmasına izin vermez ve MD Viewer bunu denemez. `.md` dosyalarını başka bir program açmıyorsa kurucu MD Viewer'ı varsayılan yapar; açıyorsa hiçbir şey değiştirilmez. Kendiniz seçmek için *Ayarlar ▸ Uygulamalar ▸ Varsayılan uygulamalar ▸ MD Viewer*'ı (Windows 11) ya da karşılama penceresindeki ve Ayarlar'daki, o sayfayı açan **Varsayılan Yap…** düğmesini kullanın. İki Windows sürümü için adımlar [kullanım kılavuzundadır](docs/USAGE.tr.md#windowsta-varsayılan-markdown-uygulaması).
+- **Klasör erişim şeridi yok.** Windows'ta MD Viewer işletim sistemi tarafından kısıtlanmaz: açtığınız dosya ve klasörleri ve bir belgenin bağlandığı dosyaları (örneğin yanındaki resimler) okur ve klasör izni istemez. Bu sınırı Windows değil uygulama korur. Bkz. [PRIVACY.md](PRIVACY.md).
+- **Kaldırma.** *Ayarlar ▸ Uygulamalar ▸ Yüklü uygulamalar ▸ MD Viewer ▸ Kaldır.* Ayarlarınız ve yorum yedekleri varsayılan olarak kalır; kaldırıcı bunları da silmek isteyip istemediğinizi sorar (`%APPDATA%\MD Viewer` ve `%LOCALAPPDATA%\MD Viewer`). Windows'un kendi *Son kullanılanlar* listeleri ve atlama listeleri Windows'a aittir; temizlenmez.
+- **Güncellemeler.** MD Viewer güncelleme denetlemez. Yeni kurucuyu [Sürümler sayfasından](https://github.com/suleymanozcan/md-viewer/releases) indirip eski sürümün üstüne kurun; ayarlarınız kalır. Windows sürümü kendi Chromium kopyasını taşır; bu yüzden yeni sürümler duyurulduğunda kurun: Chromium güvenlik düzeltmelerini onlar getirir.
+
 ## Klasör erişimi
+
+Bu bölüm Mac sürümünü anlatır. Windows'ta klasör erişim şeridi ve *Klasör Erişimi* ayarları yoktur; bkz. [Windows notları](#windows-notları).
 
 MD Viewer macOS **App Sandbox** (korumalı alan) içinde çalışır; doğrudan indirme ile Mac App Store sürümü aynı biçimde korumalı alandadır. Sizin için bunun tek bir kuralı var: MD Viewer yalnızca açtığınız ya da izin verdiğiniz öğeleri okuyabilir. Diskinizde gezinemez ve hiçbir belge onu, izin verdiğiniz klasörlerin dışındaki dosyaları okumaya yönlendiremez.
 
@@ -328,7 +401,7 @@ Güvenlik için MD Viewer ev klasörünüzün tamamına, bir diskin tamamına, s
 
 ## Klavye kısayolları
 
-Tüm kısayollar menülerde de görünür.
+Tüm kısayollar menülerde de görünür. Aşağıdaki tablo Mac içindir; Windows kısayolları [kullanım kılavuzundadır](docs/USAGE.tr.md#windowsta-klavye-kısayolları) (⌘ yerine Ctrl, ⌥ yerine Alt; birkaç istisnayla).
 
 | Kısayol | Eylem |
 |---|---|
@@ -359,10 +432,15 @@ Tüm kısayollar menülerde de görünür.
 
 MD Viewer hiçbir veri toplamaz; hesap, analitik ya da izleme içermez ve ağ üzerinden hiçbir şey göndermez: MD Viewer'ın kendi kodunda ağ iletişimi, güncelleme denetimi ve telemetri yoktur. Giden bağlantılar için sandbox hakkı yalnızca belgelerinizi çizen macOS web motoru onsuz başlayamadığı için vardır. Uzak görseller varsayılan olarak kapalıdır; açarsanız görsel sunucuları, her web sitesi gibi, IP adresinizi görür. Verdiğiniz klasör izinleri yalnızca Mac'inizde saklanır. Uygulamanın dosyalarınıza yazdığı tek şeyler, tıkladığınız bir görev kutusu ve `.review.md` yorum yan dosyasıdır. Politikanın tamamı [PRIVACY.md](PRIVACY.md) dosyasında (English ve Türkçe).
 
+**Windows'ta** MD Viewer'ın kendi kodu ağ isteği yapmaz, güncelleme denetlemez ve telemetri içermez; belgelerinizi çizen pencereler, ayarını açtığınızda internetteki görseller dışında her web isteğini engeller. Windows sürümü, kendi Chromium kopyasını taşıyan Electron üzerine kuruludur. Ayarlar, pencere düzeni, açık olan dosya ve klasörler ve belgenin yanına yazılamayan yorumların yedekleri PC'nizde (`%APPDATA%\MD Viewer` ve `%LOCALAPPDATA%\MD Viewer` içinde) saklanır ve PC'nizden hiç çıkmaz. Windows'ta App Sandbox yoktur; bkz. [Windows notları](#windows-notları) ve [PRIVACY.md](PRIVACY.md).
+
 ## Sık Sorulan Sorular
 
 **Türkçe klavyemde zoom kısayolları çalışmıyor.**
 Türkçe PC düzeninde `+` Shift+4, `=` Shift+0 tuşundadır ve ⌘⇧4 gibi sistem kısayollarıyla çakışır. MD Viewer tuşun ürettiği karaktere bakar: yakınlaştırmak için **⌘ ve `*` tuşuna** (0'ın sağındaki tuş, Shift'siz) ya da **⌘ ve sayısal tuş takımındaki `+`'ya**, uzaklaştırmak için **⌘ ve `-`'ye** (ya da tuş takımındaki `-`) basın. ABD düzeninde ⌘+ ve ⌘= çalışır. Bölünmüş görünümde yakınlaştırma etkin bölmeye uygulanır.
+
+**Türkçe klavyemde zoom kısayolları çalışmıyor (Windows).**
+**Ctrl ve `*` tuşuna** (0'ın sağındaki tuş, Shift'siz) ya da **Ctrl ve sayısal tuş takımındaki `+`'ya** basarak yakınlaştırın, **Ctrl ve `-`** (ya da tuş takımındaki `-`) ile uzaklaştırın. ABD düzeninde Ctrl+`+` ve Ctrl+`=` çalışır.
 
 **Obsidian söz dizimini nasıl kapatırım?**
 Ayarlar ▸ *Markdown* ▸ *Markdown lehçesi* bölümünden **GitHub**'ı seçin. Açık belgeler hemen yeniden çizilir. Otomatik algılama yoktur: varsayılan olarak her belge Obsidian söz dizimiyle okunur. Kasa dizinleme önerisini durdurmak için aynı bölümde *Obsidian kasalarını dizinlemeyi öner*'i kapatın.
@@ -376,14 +454,20 @@ Beyaz kâğıt üzerinde siyah metin daha okunaklıdır ve mürekkep tasarrufu s
 **Quick Look önizlemesi görünmüyor.**
 [Kurulum](#kurulum) bölümüne bakın. Uygulamayı Applications'tan bir kez açın ve Sistem Ayarları'ndaki Hızlı Bakış uzantıları listesini kontrol edin. Yine de görünmüyorsa Terminal'de `qlmanage -r` ile Quick Look önbelleğini sıfırlayın.
 
+**Windows "bilgisayarınızı korudu" diyor ya da kurucu başlamıyor.**
+[Windows bilgisayarınızı korudu](#windows-bilgisayarınızı-korudu-smartscreen) bölümüne bakın. Çalıştırılabilir dosyalar henüz imzalı değil; bu yüzden SmartScreen onay ister ve Akıllı Uygulama Denetimi açıksa onları tümüyle engelleyebilir.
+
+**Dosya Gezgini önizlemesi boş (Windows).**
+Dosya Gezgini'nde önizleme bölmesini **Alt+P** ile açın ve *Dosya Gezgini Seçenekleri ▸ Görünüm*'de *Önizleme bölmesinde önizleme işleyicilerini göster*'in açık olduğundan emin olun. PowerToys gibi başka bir program `.md` dosyalarını zaten önizliyorsa MD Viewer onun yerini almaz; MD Viewer Ayarları hangisinin etkin olduğunu söyler. Akıllı Uygulama Denetimi açıksa imzasız önizleme bileşeni engellenebilir, uygulamanın kendisi çalışır. Bkz. [Windows notları](#windows-notları).
+
 **MD Viewer dosyalarımı düzenler mi?**
-Yalnızca iki durumda: bir görev kutusuna tıkladığınızda (`.md` dosyası güncellenir; ⌘Z geri alır) ve yorum eklediğinizde (ayrı bir `<ad>.md.review.md` dosyasına kaydedilir; belgenin kendisi değişmez). Geri kalan her şey salt okunurdur; korumalı alan nedeniyle MD Viewer yalnızca açtığınız ya da izin verdiğiniz dosya ve klasörlere yazabilir.
+Yalnızca iki durumda: bir görev kutusuna tıkladığınızda (`.md` dosyası güncellenir; ⌘Z, Windows'ta Ctrl+Z, geri alır) ve yorum eklediğinizde (ayrı bir `<ad>.md.review.md` dosyasına kaydedilir; belgenin kendisi değişmez). Geri kalan her şey salt okunurdur. Mac'te korumalı alan nedeniyle MD Viewer yalnızca açtığınız ya da izin verdiğiniz dosya ve klasörlere yazabilir; Windows'ta korumalı alan yoktur ve uygulamanın kendisi bu iki durumla yetinir.
 
 **Yorumlarım nerede saklanıyor?**
 Belgenin yanında, `<ad>.md.review.md` dosyasında. Düz Markdown'dır. Belgeyle birlikte saklayın ya da işiniz bitince silin. Belgenin klasörüne izin verene kadar ([Klasör erişimi](#klasör-erişimi)) yorumlar bunun yerine uygulamanın içinde tutulur; izin verir vermez belgenin yanına taşınır.
 
 **MD Viewer güncellemeleri kendisi denetler mi?**
-Hayır. Doğrudan indirme hiçbir zaman denetlemez; yeni sürümleri [Sürümler sayfasından](https://github.com/suleymanozcan/md-viewer/releases) indirin, [değişiklik günlüğü](CHANGELOG.md) neyin değiştiğini listeler. Mac App Store sürümünü App Store günceller.
+Hayır. Doğrudan indirme hiçbir zaman denetlemez; yeni sürümleri [Sürümler sayfasından](https://github.com/suleymanozcan/md-viewer/releases) indirin, [değişiklik günlüğü](CHANGELOG.md) neyin değiştiğini listeler. Mac App Store sürümünü App Store günceller. Windows sürümü de denetlemez: yeni kurucuyu indirip eski sürümün üstüne kurun; ayarlarınız kalır.
 
 **MD Viewer neden klasör izni istiyor?**
 MD Viewer macOS App Sandbox içinde çalıştığı için yalnızca açtığınız dosyayı okuyabilir. Belgenin yanında duran görselleri göstermek, `[[bağlantıları]]` çözmek ya da yorumları yanına kaydetmek için klasöre ihtiyaç duyar. Şerit yalnızca o zaman çıkar ve klasör panelini yalnızca **Erişim Ver…** düğmesine tıklamanız açar. MD Viewer klasörü hatırlar ve Ayarlar ▸ *Klasör Erişimi* altında listeler; oradan kaldırabilirsiniz. Bkz. [Klasör erişimi](#klasör-erişimi).
@@ -396,7 +480,7 @@ MD Viewer macOS App Sandbox içinde çalıştığı için yalnızca açtığın�
 
 ## Geri bildirim
 
-Bir hata mı buldunuz ya da bir fikriniz mi var? [Issue açın](https://github.com/suleymanozcan/md-viewer/issues/new/choose); form macOS sürümünüzü, MD Viewer sürümünü ve küçük bir Markdown örneğini ister. Lütfen özel belgelerinizi eklemeyin. Ayrıca [hello@minata.dev](mailto:hello@minata.dev) adresine yazabilirsiniz. Daha fazlası [SUPPORT.md](SUPPORT.md) ve [kullanım kılavuzunda](docs/USAGE.tr.md).
+Bir hata mı buldunuz ya da bir fikriniz mi var? [Issue açın](https://github.com/suleymanozcan/md-viewer/issues/new/choose); form macOS ya da Windows sürümünüzü, MD Viewer sürümünü ve küçük bir Markdown örneğini ister. Lütfen özel belgelerinizi eklemeyin. Ayrıca [hello@minata.dev](mailto:hello@minata.dev) adresine yazabilirsiniz. Daha fazlası [SUPPORT.md](SUPPORT.md) ve [kullanım kılavuzunda](docs/USAGE.tr.md).
 
 ## Hakkında
 

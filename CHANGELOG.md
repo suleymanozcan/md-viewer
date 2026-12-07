@@ -7,6 +7,7 @@ All notable user-visible changes to MD Viewer are listed here. The format follow
 ### Added
 
 - **Summary card** under the toolbar, counted from the document (no AI): task progress (click to jump to the first open task), open comments, sections, and the lines added and removed since you last marked changes as seen. Click an item to open the matching sidebar. It is not printed or exported. Turn it off with **View ▸ Show Summary** or in Settings ▸ Content.
+- **Windows version (first release).** MD Viewer is now also available for Windows 10 and 11 on x64 and ARM64, as an installer and a portable build on the same release page. It is the same viewer, built on Electron, with the same rendering, Markdown and Obsidian syntax, vaults and canvases, live follow, Changes, comments with Send to Agent, tabs and Split View, printing and PDF export. A preview pane in File Explorer takes the place of Quick Look. Shortcuts use Ctrl and Alt instead of ⌘ and ⌥. The executables are not code-signed yet, so Windows SmartScreen asks you to confirm the first run, and Smart App Control can block them; the ARM64 build has not been run on a real ARM64 PC yet. As on the Mac, there is no automatic update. See [Install on Windows](README.md#install-on-windows).
 
 ### Fixed
 

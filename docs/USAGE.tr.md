@@ -2,7 +2,7 @@
 
 [English](USAGE.md) | Türkçe · [README'ye dön](../README.tr.md)
 
-İlk açılıştan yapay zekâ ajanıyla tam bir inceleme döngüsüne kadar adım adım kılavuz. Ekran görüntülerinde uydurma örnek belgeler kullanılmıştır.
+İlk açılıştan yapay zekâ ajanıyla tam bir inceleme döngüsüne kadar adım adım kılavuz. Ekran görüntülerinde uydurma örnek belgeler kullanılmıştır. Adımlar ve ekran görüntüleri Mac sürümünü anlatır; Windows'ta nelerin farklı olduğunu [12. bölüm](#12-windowsta-farklar) listeler.
 
 - [1. İlk açılış](#1-i̇lk-açılış)
 - [2. MD Viewer'ı varsayılan Markdown uygulaması yapın](#2-md-viewerı-varsayılan-markdown-uygulaması-yapın)
@@ -15,6 +15,7 @@
 - [9. Ayarlar](#9-ayarlar)
 - [10. Klasör erişimi](#10-klasör-erişimi)
 - [11. Hakkında penceresi ve Yardım menüsü](#11-hakkında-penceresi-ve-yardım-menüsü)
+- [12. Windows'ta farklar](#12-windowsta-farklar)
 
 ## 1. İlk açılış
 
@@ -218,5 +219,84 @@ Doğrudan indirme ile Mac App Store sürümü aynı kimliğe sahip aynı uygulam
 </p>
 
 **Yardım** menüsünde **MD Viewer Web Sitesi**, **Sorun Bildir…** ve **Gizlilik Politikası** bulunur.
+
+## 12. Windows'ta farklar
+
+MD Viewer'ın Windows sürümü aynı özelliklere sahip aynı görüntüleyicidir; bu yüzden yukarıdaki adımlar geçerlidir. Bu bölüm nelerin farklı olduğunu listeler. Kurulum, sistem gereksinimleri ve SmartScreen uyarısı için bkz. [Windows'ta kurulum](../README.tr.md#windowsta-kurulum).
+
+### Windows'ta klavye kısayolları
+
+⌘ yerine Ctrl, ⌥ yerine Alt kullanılır. ⌃ içeren Mac kısayolları, tablonun gösterdiği gibi Ctrl+Shift ya da Ctrl olur. AltGr birçok klavyede Ctrl+Alt sayıldığı için `Ctrl+Alt+<tuş>` hiç kullanılmaz; `Ctrl+Shift+0` ve `Ctrl+Shift+4` de kullanılmaz. Her kısayol menülerde de görünür.
+
+| Mac | Windows | Eylem |
+|---|---|---|
+| ⌘O · ⇧⌘O | Ctrl+O · Ctrl+Shift+O | Aç… · Klasör Aç… |
+| ⌘K | Ctrl+K | Hızlı Geçiş… |
+| ⇧⌘F | Ctrl+Shift+F | Kasada Ara… |
+| ⌘F · ⌘G · ⇧⌘G | Ctrl+F · F3 ya da Ctrl+G · Shift+F3 ya da Ctrl+Shift+G | Bul… · Sonrakini Bul · Öncekini Bul |
+| ⇧⌘R | Ctrl+Shift+R | Klasörü Yenile |
+| ⌥⌘O · ⌥⇧⌘O | Alt+O · Alt+Shift+O | Yan Yana Aç… · Bu Belgeyi Yan Yana Aç |
+| ⌘W · ⇧⌘W | Ctrl+W ya da Ctrl+F4 · Ctrl+Shift+W | Sekmeyi Kapat · Pencereyi Kapat |
+| ⌘1 … ⌘8 · ⌘9 | Ctrl+1 … Ctrl+8 · Ctrl+9 | 1…8. sekme · son sekme |
+| ⇧⌘[ · ⇧⌘] | Ctrl+PageUp · Ctrl+PageDown (ayrıca Ctrl+Shift+Tab · Ctrl+Tab) | Önceki sekme · Sonraki sekme |
+| ⌃⌘1 · ⌃⌘2 | Ctrl+Shift+1 · Ctrl+Shift+2 | Sayfa görünümü · Akış görünümü |
+| ⌥⌘1 … ⌥⌘6 | Alt+1 … Alt+6 | Kenar çubuğu: Küçük Resimler · İçindekiler · Dosyalar · Değişiklikler · Yorumlar · Bağlantılar |
+| ⌃⌘S · ⌃⌥⌘S | Ctrl+B · Ctrl+Shift+B | Sol kenar çubuğunu gizle/göster · sağ kenar çubuğunu gizle/göster |
+| ⇧⌘L | Ctrl+Shift+L | Değişiklikleri Takip Et |
+| ⌃⌘X · ⌃⌘Y | Ctrl+Shift+X · Ctrl+Shift+Y | Bölmeleri Değiştir · Kaydırmayı Eşitle |
+| ⌥⌘← · ⌥⌘→ | Alt+← · Alt+→ | Sol bölmeye · sağ bölmeye odaklan |
+| ⌘+ · ⌘− · ⌘0 | Ctrl++ · Ctrl+− · Ctrl+0 | Yakınlaştır · Uzaklaştır · Varsayılan Yakınlaştırmaya Dön |
+| ⌃⌘0 · ⌥⌘0 · ⌥⌘9 | Alt+Shift+0 · Alt+0 · Alt+9 | Gerçek Boyut · Genişliğe Sığdır · Sayfaya Sığdır |
+| ⇧⌘K | Ctrl+Shift+K | Yorum Ekle… |
+| ⌘↩ | Ctrl+Enter | Yorumu kaydet |
+| ⌥⌘P | Alt+P | Ajana Gönder (Ajan İçin İstemi Kopyala) |
+| ⌘Z | Ctrl+Z (yinele: Ctrl+Y ya da Ctrl+Shift+Z) | Görev kutusu tıklamasını geri al |
+| ⇧⌘E · ⌘P | Ctrl+Shift+E · Ctrl+P | PDF Olarak Dışa Aktar… · Yazdır… |
+| ⌘R · ⌃⌘F | Ctrl+R ya da F5 · F11 | Yeniden Yükle · Tam Ekran |
+| ⌘, | Ctrl+, | Ayarlar |
+
+Ayrıca: **Ctrl+Q** çıkar, **Ctrl+M** simge durumuna küçültür. **Alt+P** MD Viewer içinde Ajana Gönder'dir; Dosya Gezgini'nin önizleme bölmesi kısayolu da Alt+P'dir ve ikisi birbirine karışmaz, çünkü her biri yalnız kendi penceresinde çalışır. Türkçe klavyede yakınlaştırma Ctrl ve `*` tuşuyla ya da Ctrl ve sayısal tuş takımındaki `+` ile çalışır; bkz. [SSS](../README.tr.md#sık-sorulan-sorular).
+
+### Menüler ve pencereler
+
+- Menüler (**Dosya**, **Düzen**, **Görünüm**, **Pencere**, **Yardım**) sekmelerin yanında, başlık çubuğundadır. Dar pencerede tek **☰** düğmesine iner. Odağı menülere taşımak için **Alt** tuşuna tek başına, bir menüyü açmak için **Alt** ve bir harfe basın.
+- **Ayarlar…** ve **MD Viewer'dan Çık** **Dosya** menüsündedir. **MD Viewer Hakkında** ve **Varsayılan Markdown Görüntüleyici Yap…** **Yardım** menüsündedir.
+- Son pencereyi kapattığınızda MD Viewer kapanır. Dosyasız başlatırsanız karşılama penceresi görünür. Açık olan dosya ve klasörler bir sonraki açılışta geri gelir.
+
+### Windows'ta varsayılan Markdown uygulaması
+
+Windows bir uygulamanın kendini varsayılan yapmasına izin vermez; bu yüzden MD Viewer bunu sizin yerinize asla yapmaz. `.md` dosyalarını başka bir program açmıyorsa kurucu MD Viewer'ı varsayılan yapar; başka bir uygulama zaten açıyorsa hiçbir şey değiştirilmez. Kendiniz seçmek için:
+
+- **Windows 11:** *Ayarlar ▸ Uygulamalar ▸ Varsayılan uygulamalar ▸ MD Viewer*, sonra `.md` için MD Viewer'ı seçin. Karşılama penceresindeki ve Ayarlar'daki **Varsayılan Yap…** düğmesi ile **Yardım ▸ Varsayılan Markdown Görüntüleyici Yap…** tam bu sayfayı açar.
+- **Windows 10:** *Ayarlar ▸ Uygulamalar ▸ Varsayılan uygulamalar ▸ Dosya türüne göre varsayılan uygulamaları seçin*, sonra `.md` için MD Viewer'ı seçin. Windows 10'da **Varsayılan Yap…** düğmesi genel *Varsayılan uygulamalar* sayfasını açar ve MD Viewer bu adımları gösterir.
+- **İki sürümde de:** Dosya Gezgini'nde bir `.md` dosyasına sağ tıklayın ▸ *Birlikte aç* ▸ *Başka bir uygulama seç* ▸ *MD Viewer* ▸ *Her zaman*.
+
+MD Viewer `.canvas` ve `.txt` dosyaları için de *Birlikte aç* listesinde görünür, ama bunlar için kendini asla varsayılan olarak sunmaz. Taşınabilir sürümde dosya ilişkilendirmesi ve **Varsayılan Yap…** denetimleri yoktur.
+
+### Dosya Gezgini'nde önizleme
+
+Bu, Quick Look'un karşılığıdır. Önizleme bölmesi açıkken (Dosya Gezgini'nde **Alt+P**) bir Markdown dosyası seçtiğinizde dosyayı Mermaid diyagramları, matematik ve Obsidian söz dizimiyle çizilmiş olarak okursunuz. Notlar:
+
+- *Microsoft Edge WebView2 Çalışma Zamanı* gerekir; Windows 11'de ve çoğu Windows 10 PC'de vardır. Yoksa önizleme düz metin gösterir.
+- Hiçbir şey görünmüyorsa *Dosya Gezgini Seçenekleri ▸ Görünüm*'de *Önizleme bölmesinde önizleme işleyicilerini göster* seçeneğini açın.
+- `.md` dosyalarını yalnız tek program önizleyebilir. Başka biri zaten yapıyorsa (örneğin PowerToys'un Markdown önizlemesi) MD Viewer onun yerini almaz; *Ayarlar ▸ Varsayılan uygulama ▸ Dosya Gezgini önizlemesi* hangisinin etkin olduğunu gösterir. Önce diğerini kapatın, sonra MD Viewer'ınkini açın. PowerToys'un önizlemesini sonradan açarsanız MD Viewer'ınkinin yerini alır (PowerToys'un belgelenmiş davranışı) ve MD Viewer Ayarları çakışmayı yeniden gösterir.
+- Önizleme yalnız belgenin içindeki görselleri gösterir; dosyanın yanındaki resimler ve web görselleri yüklenmez, `[[bağlantılar]]` çözümlenmez.
+- 2 MiB'tan büyük Markdown dosyaları not eşliğinde düz metin (ilk 256 KiB) olarak gösterilir.
+- Akıllı Uygulama Denetimi imzasız önizleme bileşenini engelleyebilir (bkz. [Windows'ta kurulum](../README.tr.md#windows-bilgisayarınızı-korudu-smartscreen)); o zaman önizleme bölmesi boş kalır, uygulamanın kendisi etkilenmez.
+
+Önizlemeyi MD Viewer Ayarları'ndan istediğiniz zaman kapatabilirsiniz. Taşınabilir sürümde Dosya Gezgini önizlemesi yoktur.
+
+### Görev çubuğu atlama listesi ve son dosyalar
+
+MD Viewer'ın görev çubuğundaki düğmesine sağ tıklayın: atlama listesi son belgelerinizi ve bir **Son Klasörler** listesini gösterir (bir klasöre tıklamak onu açar). Windows, açtığınız her dosyayı kendi *Son kullanılanlar* listelerine ve atlama listesine ekler. Bu listeler Windows'a aittir ve MD Viewer'ı kaldırdığınızda temizlenmez. Taşınabilir sürümde atlama listesi yoktur.
+
+### Klasörler, yorumlar, yazdırma ve veri
+
+- **Klasör erişim şeridi yok.** Windows'ta MD Viewer işletim sistemi tarafından kısıtlanmaz; bu yüzden [10. Klasör erişimi](#10-klasör-erişimi) geçerli değildir. MD Viewer açtığınız dosya ve klasörleri ve bir belgenin bağlandığı dosyaları (örneğin yanındaki resimler) okur ve klasör izni istemez. Bu sınırı Windows değil uygulama korur.
+- **Yorumlar.** `<belge>.md.review.md` yorum dosyası doğrudan belgenin yanına yazılır ve Mac'tekiyle aynı biçimdedir. Klasör yazılabilir değilse yorumlar `%APPDATA%\MD Viewer\Reviews\` içinde tutulur ve sonra belgenin yanına taşınır.
+- **Yazdırma.** **Yazdır** Windows yazdırma penceresini açar. Windows seçtiğiniz kâğıdı MD Viewer'a bildirmez; bu yüzden kâğıt boyutu Ayarlar ▸ *Yazdırma ve PDF*'ten gelir. **PDF Olarak Dışa Aktar** **Ctrl+Shift+E**'dir.
+- **Hakkında.** *Yardım ▸ MD Viewer Hakkında* sürümü ve derleme numarasını gösterir; destek talebi için sürüm satırına tıklayarak Windows sürümünüz ve işlemci mimarinizle birlikte kopyalayın.
+- **Veri.** Ayarlar ve pencere düzeni `%APPDATA%\MD Viewer` içindedir; web motorunun önbelleği `%LOCALAPPDATA%\MD Viewer` içindedir. Kaldırıcının silmesine siz izin vermedikçe kaldırma bunları korur. Bkz. [PRIVACY.md](../PRIVACY.md).
+- **Güncellemeler.** MD Viewer güncelleme denetlemez. Yeni kurucuyu [Sürümler sayfasından](https://github.com/suleymanozcan/md-viewer/releases) indirip eski sürümün üstüne kurun; ayarlarınız kalır.
 
 Yardım için [SUPPORT.md](../SUPPORT.md) dosyasına bakın.
