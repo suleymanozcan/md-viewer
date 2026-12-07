@@ -4,21 +4,23 @@ Copyright (c) 2026 Minata Entertainment, LLC. All rights reserved.
 
 MD Viewer (the "Software") is free to use, closed-source software. The
 source code is not published. This license applies to the Software as
-distributed in the disk image (DMG) files on the Releases page of this
-repository, and to the documentation and screenshots in this repository.
+distributed in the macOS disk image (DMG) files and the Windows installer
+and portable (EXE) files on the Releases page of this repository, and to
+the documentation and screenshots in this repository.
 
 1. Free use
    You may download, install and use the Software on any number of
-   Macs that you own or control, for personal, educational and
-   commercial purposes, at no charge.
+   Macs and Windows PCs that you own or control, for personal,
+   educational and commercial purposes, at no charge.
 
 2. Redistribution
-   You may redistribute the unmodified DMG exactly as published by
-   Minata Entertainment, LLC (together with its SHA-256 checksum, if
-   you wish), free of charge, provided that you do not alter it and
-   you keep this license and the third-party notices intact. You may
-   not sell the Software, charge for access to it, or bundle it with a
-   paid product in a way that makes it look like a paid feature.
+   You may redistribute the unmodified DMG or EXE files exactly as
+   published by Minata Entertainment, LLC (together with their SHA-256
+   checksums, if you wish), free of charge, provided that you do not
+   alter them and you keep this license and the third-party notices
+   intact. You may not sell the Software, charge for access to it, or
+   bundle it with a paid product in a way that makes it look like a
+   paid feature.
 
 3. Restrictions
    You may not modify the Software, create derivative works from it,

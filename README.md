@@ -490,6 +490,6 @@ MD Viewer is developed by **Minata Entertainment, LLC**, a studio in Antalya, TÃ
 
 ## License
 
-MD Viewer is free to use, including for commercial work, and you may redistribute the unmodified DMG. It is closed-source software provided without warranty. See [LICENSE](LICENSE). The libraries bundled in the app keep their own licenses, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MD Viewer is free to use, including for commercial work, and you may redistribute the unmodified DMG and EXE files. It is closed-source software provided without warranty. See [LICENSE](LICENSE). The libraries bundled in the app keep their own licenses, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Â© 2026 Minata Entertainment, LLC

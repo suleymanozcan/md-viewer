@@ -490,6 +490,6 @@ MD Viewer, **Minata Entertainment, LLC** tarafından geliştirilir. Minata Enter
 
 ## Lisans
 
-MD Viewer ticari işler dahil kullanımı ücretsizdir ve değiştirilmemiş DMG'yi yeniden dağıtabilirsiniz. Kapalı kaynaklı bir yazılımdır ve garanti verilmez. Bkz. [LICENSE](LICENSE) (İngilizce). Uygulamaya paketlenen kütüphaneler kendi lisanslarını korur; [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) dosyasında listelenir.
+MD Viewer ticari işler dahil kullanımı ücretsizdir ve değiştirilmemiş DMG ve EXE dosyalarını yeniden dağıtabilirsiniz. Kapalı kaynaklı bir yazılımdır ve garanti verilmez. Bkz. [LICENSE](LICENSE) (İngilizce). Uygulamaya paketlenen kütüphaneler kendi lisanslarını korur; [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) dosyasında listelenir.
 
 © 2026 Minata Entertainment, LLC
