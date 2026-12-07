@@ -10,15 +10,15 @@ body:
   - type: input
     id: macos
     attributes:
-      label: macOS version / macOS sürümü
-      placeholder: "macOS 26.1"
+      label: macOS or Windows version / macOS ya da Windows sürümü
+      placeholder: "macOS 26.1 or Windows 11 24H2"
     validations:
       required: true
   - type: input
     id: version
     attributes:
       label: MD Viewer version / MD Viewer sürümü
-      description: MD Viewer ▸ About MD Viewer. / MD Viewer ▸ MD Viewer Hakkında.
+      description: MD Viewer ▸ About MD Viewer (on Windows Help ▸ About MD Viewer). / MD Viewer ▸ MD Viewer Hakkında (Windows'ta Yardım ▸ MD Viewer Hakkında).
       placeholder: "0.2.2"
     validations:
       required: true
